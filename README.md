@@ -55,4 +55,5 @@ siRNA_len  <- 21
 Run the script from RStudio or the command line:BashRscript RNAi_Pinfestans_EU07_Pipeline.R
 Output DescriptionOutput FileDescriptionresults/Verified_Ungapped_21nt_Hits.csvComplete summary table containing siRNA_ID, target locus (PITG_06722, PITG_14371), exact transcript and bacterial coordinates, strand (+/-), Mismatches = 0, Gaps = 0, Identity_Pct = 100.0, GC_Pct, and Host_Hits_MM2.results/Verified_Safe_siRNAs.fastaFASTA file containing the verified 21-nt lead siRNA sequences.results/Verified_Ungapped_Alignments.txtHuman-readable, ungapped pairwise alignments confirming exact 21/21 nucleotide matches without indels.results/Figure1_Advanced_Scientific_Panel.tiff300 DPI LZW-compressed multi-panel figure showing spatial binding sites (Panel A) and GC content vs. RISC thresholds (Panel B).Target Loci InvestigatedPITG_06722: RxLR effector family protein (Phytophthora infestans) associated with host immune suppression and virulence.PITG_14371: Conserved metabolic/transport locus (Phytophthora infestans).CitationIf you use this pipeline in your research, please cite the repository and/or its archived Z
 RNAi Screening Pipeline: Bacillus velezensis EU07 vs. Phytophthora infestans. GitHub. [https://github.com/baysalo]
-LicenseThis project is licensed under the MIT License.
+
+This project is licensed under the MIT License.
