@@ -1,6 +1,6 @@
 # ==============================================================================
 # Cross-Kingdom RNAi Screening Pipeline: EU07 vs. Phytophthora infestans
-# Strict Ungapped 21-nt Matching, Host Filtering, & 300 DPI Visualization
+# Strict Ungapped 21-nt Matching, Host Filtering, &  Visualization
 # ==============================================================================
 
 # 0. Setup & Package Loading
